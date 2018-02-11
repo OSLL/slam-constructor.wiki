@@ -1,5 +1,3 @@
-# Single Hypothesis Laser-scan-based SLAM Overview
-
 **NB**: based on https://github.com/OSLL/slam-constructor/commit/415f6ace946ca14aad4e4af771b3cb92b586fd62
 
 ![](https://github.com/OSLL/slam-constructor/blob/master/docs/1h-SLAM.png)
